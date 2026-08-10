@@ -6,12 +6,12 @@ const SelectedWork = () => {
     return (
         <section
             id="work"
-            className="px-6 py-32 md:px-10 md:py-40"
+            className="px-6 py-0 md:px-10 md:py-10"
         >
             <div className="mx-auto max-w-7xl">
                 {/* Section Header */}
                 <Reveal>
-                    <div className="mb-16 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
+                    <div className="mb-16 flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
                         <div>
                             <p className="mb-4 text-[10px] uppercase tracking-[0.25em] text-white/30">
                                 Selected Work

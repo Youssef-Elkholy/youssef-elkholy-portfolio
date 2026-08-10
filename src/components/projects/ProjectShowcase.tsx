@@ -34,7 +34,7 @@ const ProjectShowcase = ({
 
     return (
         <Reveal>
-            <div className="mb-8 grid gap-5 md:grid-cols-[100px_1fr_auto] md:items-end">
+            <div className="my-15 grid gap-5 md:grid-cols-[100px_1fr_auto] md:items-end">
                 <span className="font-mono text-sm text-white/25">
                     {project.number}
                 </span>
