@@ -1,3 +1,4 @@
+/* eslint-disable react/no-unescaped-entities */
 import { expertise } from "@/data/expertise";
 import Reveal from "@/components/ui/Reveal";
 

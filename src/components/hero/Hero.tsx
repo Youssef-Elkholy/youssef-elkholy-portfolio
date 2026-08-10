@@ -2,7 +2,7 @@ const Hero = () => {
     return (
         <section
             id="home"
-            className="relative flex min-h-screen items-center overflow-hidden px-6 pt-24 md:px-10"
+            className="relative flex min-h-screen items-center overflow-hidden px-6 pt-10 md:px-10"
         >
             {/* Background glow */}
             <div className="pointer-events-none absolute inset-0">

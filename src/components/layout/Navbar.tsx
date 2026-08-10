@@ -45,7 +45,9 @@ const Navbar = () => {
 
                     {/* Desktop Resume */}
                     <a
-                        href="/resume.pdf"
+                        href="/Youssef Elkholy_Front End Developer_CV.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="hidden rounded-full border border-white/10 px-3.5 py-1.5 text-xs text-white transition-all duration-200 hover:border-white/20 hover:bg-white hover:text-black md:block"
                     >
                         Resume ↗
