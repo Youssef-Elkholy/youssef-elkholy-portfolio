@@ -1,4 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitcount+Ink:wght@100..900&display=swap");
+
 @import "tailwindcss";
+
+@theme {
+  --font-bitcount: "Bitcount Ink", system-ui;
+}
 
 :root {
   --background: #0a0a0a;

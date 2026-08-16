@@ -11,7 +11,19 @@ export const expertise: ExpertiseCategory[] = [
     title: "Frontend",
     description:
       "Building scalable interfaces with modern React architecture and a strong focus on maintainability.",
-    technologies: ["React", "Next.js", "TypeScript", "Vite"],
+    technologies: [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "Vite",
+      "React Hook Form",
+      "ZOD",
+      "bootstrap",
+      "Tailwind.css",
+      "Framer Motion",
+      "React Highcharts",
+      "Floating UI",
+    ],
   },
 
   {
@@ -19,7 +31,7 @@ export const expertise: ExpertiseCategory[] = [
     title: "State & Data",
     description:
       "Managing server state, client state and asynchronous data flows with predictable patterns.",
-    technologies: ["TanStack Query", "Zustand", "Redux Toolkit"],
+    technologies: ["TanStack Query", "Zustand", "Redux Toolkit", "Context API"],
   },
 
   {
@@ -43,6 +55,6 @@ export const expertise: ExpertiseCategory[] = [
     title: "Mobile",
     description:
       "Extending frontend expertise into mobile experiences using the React Native ecosystem.",
-    technologies: ["React Native", "Expo", "Expo Router"],
+    technologies: ["React Native", "Expo", "Expo Router","Native Wind"],
   },
 ];

@@ -13,11 +13,11 @@ export const aboutContent = {
 
   stats: [
     {
-      value: "2.5+",
+      value: "3.5+",
       label: "Years experience",
     },
     {
-      value: "React",
+      value: "React & React Native",
       label: "Primary ecosystem",
     },
     {

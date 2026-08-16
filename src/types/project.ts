@@ -1,15 +1,18 @@
-export type ProjectLayout = "browser" | "dashboard" | "mobile";
+export type ProjectCategory =
+  | "All"
+  | "React"
+  | "Next"
+  | "React Native & Expo"
+  | "Node & Postgre SQL";
 
 export type Project = {
-  id: string;
-  number: string;
+  id: number;
   title: string;
-  category: string;
   description: string;
-  technologies: string[];
-  features: string[];
+  category: ProjectCategory;
+  featured: boolean;
   image: string;
-  layout: ProjectLayout;
-  href?: string;
-  github?: string;
+  technologies: string[];
+  liveUrl?: string;
+  githubUrl?: string;
 };

@@ -89,6 +89,25 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Person",
+              name: "Youssef Elkholy",
+              jobTitle: "Frontend Engineer",
+              url: "https://youssef-elkholy-portfolio.vercel.app",
+              sameAs: [
+                "https://github.com/Youssef-Elkholy",
+                "https://www.linkedin.com/in/youssef-ashraf25/",
+              ],
+            }),
+          }}
+        />
+
+      </head>
       <body className={`${geistSans.variable} ${geistMono.variable} min-h-full flex flex-col`}>{children}</body>
     </html>
   );
