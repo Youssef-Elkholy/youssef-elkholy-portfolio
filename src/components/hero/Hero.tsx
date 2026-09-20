@@ -3,13 +3,14 @@
 import {
     motion,
     useReducedMotion,
+    type Variants,
 } from "framer-motion";
 
 // =====================================================
 // Animation Variants
 // =====================================================
 
-const containerVariants = {
+const containerVariants: Variants = {
     hidden: {},
 
     visible: {
@@ -19,7 +20,7 @@ const containerVariants = {
     },
 };
 
-const itemVariants = {
+const itemVariants: Variants = {
     hidden: {
         opacity: 0,
         y: 24,
