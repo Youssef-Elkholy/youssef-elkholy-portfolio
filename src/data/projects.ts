@@ -3,11 +3,37 @@ import { Project } from "@/types/project";
 export const projects: Project[] = [
   {
     id: 1,
+    title: "Argaam Media",
+    description:
+      "Argaam Media — Developed a scalable bilingual media platform using **React.js**, integrating the **YouTube Data API** to dynamically manage playlists, episodes, video metadata, views, and durations. Implemented **Arabic/English localization, RTL support, responsive layouts, search, watchlists, video playback, and reusable data-fetching components** for a seamless content discovery experience.",
+    category: "React",
+    featured: true,
+    image: "/projects/argaamMedia.png",
+    technologies: [
+      "React.js",
+      "Vite",
+      "react router dom",
+      "tanstack/react-query",
+      "axios",
+      "bootstrap",
+      "bootstrap icons",
+      "i18next",
+      "i18next-browser-languagedetector",
+      "i18next-http-backend",
+      "react-youtube",
+      "swiper",
+    ],
+    liveUrl: "https://argaam-originales.argaam-ir.com/en",
+    githubUrl: "https://github.com/Youssef-Elkholy",
+  },
+
+  {
+    id: 2,
     title: "GASCO | غازكو",
     description:
       "National Gas & Industrialization Company (GASCO) was set up in 1963 by merging the National Gas Company in Dammam with Saudi Manufacturing and Gas Company in Riyadh. In 1975, the Saudi government merged all other gas companies into GASCO. GASCO specializes in the filling and distribution of gas and its derivatives for residential and commercial uses.",
     category: "React",
-    featured: true,
+    featured: false,
     image: "/projects/GASCO.png",
     technologies: [
       "React.js",
@@ -31,7 +57,7 @@ export const projects: Project[] = [
   },
 
   {
-    id: 2,
+    id: 3,
     title: "Walaa | ولاء",
     description:
       "Walaa's principles focus on transparency and professionalism, providing reliable information to support investors and achieve mutual success.",
@@ -60,7 +86,7 @@ export const projects: Project[] = [
   },
 
   {
-    id: 3,
+    id: 4,
     title: "al-dawaa | DMSCO",
     description:
       "Al-Dawaa Medical Services Company (DMSCO) is a premier healthcare organization in the Kingdom of Saudi Arabia, specializing in the retail, transportation, and distribution of pharmaceutical and healthcare products.",
@@ -89,7 +115,7 @@ export const projects: Project[] = [
   },
 
   {
-    id: 4,
+    id: 5,
     title: "VILLTAK COLLECTION",
     description:
       "VILLTAK COLLECTION is an ultra- Luxury holiday villa collection where our properties are in the most sought-after destinations in Europe: Saint Tropez, France, and Forte Dei Marmi, Italy. Our locations offer the perfect combination of proximity to the sea and city centre, providing you with the ideal environment for a luxurious and relaxing vacation.",
@@ -111,7 +137,7 @@ export const projects: Project[] = [
   },
 
   {
-    id: 5,
+    id: 6,
     title: "PAYMENT HUB",
     description:
       "Find Exclusive merchants, products and more actions , Explore the world of payment with Payment HUB and buy products and services from various merchants using different payment methods",
@@ -135,7 +161,7 @@ export const projects: Project[] = [
   },
 
   {
-    id: 6,
+    id: 7,
     title: "Argaam Intelligence",
     description:
       "In-depth analytical reports and curated weekly articles to support your investment decisions.",

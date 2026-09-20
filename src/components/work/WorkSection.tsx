@@ -264,65 +264,59 @@ const WorkSection = () => {
                 =========================================== */}
 
                 <div className="mt-12">
+                    <AnimatePresence mode="popLayout">
+                        {filteredProjects.length > 0 ? (
+                            <>
+                                {featuredProject && (
+                                    <motion.div
+                                        key={`featured-${featuredProject.id}`}
+                                        layout
+                                        initial={{
+                                            opacity: 0,
+                                            y: 30,
+                                        }}
+                                        animate={{
+                                            opacity: 1,
+                                            y: 0,
+                                        }}
+                                        exit={{
+                                            opacity: 0,
+                                            y: -20,
+                                        }}
+                                        transition={{
+                                            duration: 0.5,
+                                            ease: [0.22, 1, 0.36, 1],
+                                        }}
+                                        className="mb-5"
+                                    >
+                                        <ProjectCard
+                                            project={featuredProject}
+                                            featured
+                                        />
+                                    </motion.div>
+                                )}
 
-                    <AnimatePresence
-                        mode="popLayout"
-                    >
-
-                        {/* Featured */}
-
-                        {featuredProject && (
-                            <motion.div
-                                key={`featured-${featuredProject.id}`}
-                                layout
-                                initial={{
-                                    opacity: 0,
-                                    y: 30,
-                                }}
-                                animate={{
-                                    opacity: 1,
-                                    y: 0,
-                                }}
-                                exit={{
-                                    opacity: 0,
-                                    y: -20,
-                                }}
-                                transition={{
-                                    duration: 0.5,
-                                    ease: [0.22, 1, 0.36, 1],
-                                }}
-                                className="mb-5"
-                            >
-                                <ProjectCard
-                                    project={featuredProject}
-                                    featured
-                                />
-                            </motion.div>
+                                <motion.div
+                                    layout
+                                    className="
+                    grid
+                    gap-5
+                    md:grid-cols-2
+                "
+                                >
+                                    {otherProjects.map((project) => (
+                                        <ProjectCard
+                                            key={project.id}
+                                            project={project}
+                                        />
+                                    ))}
+                                </motion.div>
+                            </>
+                        ) : (
+                            <div className="h-100 flex items-center justify-center">
+                                <p className="text-xl font-bold uppercase text-gray-400">Projects Comming Soon</p>
+                            </div>
                         )}
-
-
-                        {/* Grid */}
-
-                        <motion.div
-                            layout
-                            className="
-                                grid
-                                gap-5
-                                md:grid-cols-2
-                            "
-                        >
-
-                            {otherProjects.map(
-                                (project) => (
-                                    <ProjectCard
-                                        key={project.id}
-                                        project={project}
-                                    />
-                                )
-                            )}
-
-                        </motion.div>
-
                     </AnimatePresence>
 
                 </div>
